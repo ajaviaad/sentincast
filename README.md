@@ -1,4 +1,4 @@
-# SentinCast: AI AppSec Architect for VS Code
+# SentinCast (Sentin Cast): AI AppSec Architect for VS Code
 
 **SentinCast** is a Visual Studio Code extension for AI code review, application security analysis and audit evidence. It brings software architecture, development, code security and governance into one AI-native VS Code extension.
 
@@ -42,6 +42,24 @@ Bring your own AI provider key: **OpenAI, Claude or Gemini**. Personal keys, sel
 
 Requires VS Code 1.95 or later on Windows, macOS or Linux.
 
+## Verify your download (v3.0.4)
+
+If you download the extension file (`.vsix`) manually, you can confirm it is the official, unmodified release by checking its SHA-256 hash.
+
+| Edition | File | SHA-256 |
+|---|---|---|
+| Open VSX | `sentin.sentincast-pro-3.0.4.vsix` | `99a4066efdff45f3eb34538bd1171f986bad6ec21eb8916a7bfb45a843153244` |
+| VS Marketplace | `SentinAILab.sentincast-pro-3.0.4.vsix` | `d6832afb2c99c8d4063ec5adb9642a7a7fa56c8c09b4c3a42e9ed2dfc29e7f47` |
+| Enterprise (VS Marketplace) | `SentinAILab.sentincast-enterprise-3.0.4.vsix` | `c015c119a17844734ccba953ed8916ac398c9e3f5bfe1cbd37ce2a147707bf02` |
+
+Check the hash:
+
+- **Windows (PowerShell):** `Get-FileHash .\sentin.sentincast-pro-3.0.4.vsix -Algorithm SHA256`
+- **macOS:** `shasum -a 256 sentin.sentincast-pro-3.0.4.vsix`
+- **Linux:** `sha256sum sentin.sentincast-pro-3.0.4.vsix`
+
+The result must match the table exactly. Installs from the Extensions view in VS Code are verified automatically.
+
 ## Plans
 
 | Plan | What you get |
@@ -60,3 +78,5 @@ See [pricing](https://sentincast.com/#pricing).
 ---
 
 SentinCast is a product by [SentinAI Lab](https://sentin.eu).
+
+**Keywords:** SentinCast, Sentin Cast, AI code review, AI security code scanner, VS Code AI extension, threat modeling, SBOM, CWE, CVE, pull request review, code quality gate, audit evidence, AppSec.
