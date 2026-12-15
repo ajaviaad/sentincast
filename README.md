@@ -1,4 +1,4 @@
-# SentinCast (Sentin Cast): AI AppSec Architect for VS Code
+# SentinCast: AI AppSec Architect for VS Code
 
 **SentinCast** is a Visual Studio Code extension for AI code review, application security analysis and audit evidence. It brings software architecture, development, code security and governance into one AI-native VS Code extension.
 
@@ -78,5 +78,3 @@ See [pricing](https://sentincast.com/#pricing).
 ---
 
 SentinCast is a product by [SentinAI Lab](https://sentin.eu).
-
-**Keywords:** SentinCast, Sentin Cast, AI code review, AI security code scanner, VS Code AI extension, threat modeling, SBOM, CWE, CVE, pull request review, code quality gate, audit evidence, AppSec.
